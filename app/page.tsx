@@ -1,23 +1,28 @@
 export default function Home() {
+  const whatsappHref =
+    'https://wa.me/5493834406823?text=Hola%20Villagra%E2%80%99s%2C%20quiero%20hacer%20una%20consulta.';
+  const instagramHref = 'https://www.instagram.com/villagras.catamarca';
+  const mapsHref = 'https://maps.google.com/?q=Av.+Illia+509+Catamarca+Capital+Argentina';
+
   const services = [
-    { name: 'Corte de hombre', price: '$15.000', desc: 'Precisión, estilo y terminación premium.' },
-    { name: 'Corte de niño', price: '$12.000', desc: 'Atención cuidada, prolijidad y paciencia.' },
-    { name: 'Corte de dama', price: '$20.000', desc: 'Servicio pensado para imagen, detalle y presencia.' },
+    { name: 'Corte de hombre', price: '$15.000', desc: 'Corte prolijo, actual o clásico, con terminación cuidada.' },
+    { name: 'Corte de niño', price: '$12.000', desc: 'Atención tranquila, prolija y con paciencia para los más chicos.' },
+    { name: 'Corte de dama', price: '$20.000', desc: 'Servicio pensado para renovar la imagen con detalle y presencia.' },
     { name: 'Perfilado de barba', price: '$6.000', desc: 'Definición, simetría y terminación limpia.' },
   ];
 
   const features = [
-    'Imagen de marca premium y coherente',
-    'Atención profesional en barbería y peluquería',
-    'Ubicación céntrica en Catamarca Capital',
-    'Medios de pago simples y rápidos',
+    'Peluquería familiar con historia desde 1965',
+    'Local en Av. Illia 509 desde 1990',
+    'Atención por orden de llegada',
+    'Cortes, barba y servicios de peluquería',
   ];
 
   const gallery = [
-    'Cortes modernos',
-    'Barbas prolijas',
-    'Ambiente premium',
-    'Atención personalizada',
+    'Cortes masculinos',
+    'Perfilado de barba',
+    'Corte clásico a tijera',
+    'Alisados y servicios de peluquería',
   ];
 
   return (
@@ -31,25 +36,26 @@ export default function Home() {
               <div className="text-sm font-medium">Peluquería y barbería</div>
             </div>
             <a
-              href="#contacto"
+              href={whatsappHref}
+              target="_blank"
+              rel="noopener noreferrer"
               className="rounded-full bg-[#0f5132] px-4 py-2 text-sm font-medium text-white transition hover:scale-[1.02]"
             >
-              Reservar turno
+              Consultar por WhatsApp
             </a>
           </header>
 
           <div className="grid gap-10 pb-14 pt-16 lg:grid-cols-[1.25fr_0.9fr] lg:items-center lg:pb-20 lg:pt-24">
             <div>
               <div className="mb-4 inline-flex rounded-full border border-[#0f5132]/15 bg-white/60 px-4 py-2 text-xs font-medium uppercase tracking-[0.22em] text-[#0f5132] backdrop-blur">
-                Estilo premium en Catamarca
+                Peluquería y barbería en Catamarca
               </div>
               <h1 className="max-w-3xl text-5xl font-semibold leading-tight sm:text-6xl lg:text-7xl">
-                Presencia, detalle y estilo en cada servicio.
+                Tu mejor versión empieza acá.
               </h1>
               <p className="mt-6 max-w-2xl text-base leading-7 text-black/70 sm:text-lg">
-                Una landing diseñada para transmitir una imagen premium de Villagra’s peluquería y barbería:
-                cortes, perfilado, atención profesional y una identidad visual fuerte basada en verde Rolex,
-                rosado pastel y beige.
+                En Villagra’s combinamos tradición familiar, atención profesional y una imagen renovada
+                para que cada corte, barba o servicio de peluquería tenga una terminación prolija y cuidada.
               </p>
 
               <div className="mt-8 flex flex-wrap gap-3">
@@ -60,7 +66,9 @@ export default function Home() {
                   Ver servicios
                 </a>
                 <a
-                  href="#ubicacion"
+                  href={mapsHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
                   className="rounded-full border border-black/10 bg-white/70 px-6 py-3 text-sm font-medium backdrop-blur transition hover:bg-white"
                 >
                   Cómo llegar
@@ -68,9 +76,9 @@ export default function Home() {
               </div>
 
               <div className="mt-10 grid gap-4 sm:grid-cols-3">
-                <StatCard title="Ubicación" value="Av. Ilia 509" subtitle="Catamarca Capital" />
-                <StatCard title="Horario" value="Lun a sáb" subtitle="Atención por bloques" />
-                <StatCard title="Pagos" value="Efectivo" subtitle="y billeteras virtuales" />
+                <StatCard title="Ubicación" value="Av. Illia 509" subtitle="Catamarca Capital" />
+                <StatCard title="Atención" value="Por llegada" subtitle="Sin turno previo" />
+                <StatCard title="Pagos" value="Efectivo" subtitle="transferencia y débito" />
               </div>
             </div>
 
@@ -79,7 +87,7 @@ export default function Home() {
               <div className="absolute -bottom-6 right-0 hidden h-32 w-32 rounded-full bg-[#0f5132]/20 blur-3xl lg:block" />
               <div className="relative rounded-[2rem] border border-black/10 bg-white/70 p-4 shadow-2xl backdrop-blur-xl">
                 <div className="rounded-[1.6rem] bg-gradient-to-br from-[#0f5132] via-[#164b37] to-[#1f2b24] p-8 text-white shadow-inner">
-                  <div className="text-xs uppercase tracking-[0.3em] text-[#e9d9de]">Branding premium</div>
+                  <div className="text-xs uppercase tracking-[0.3em] text-[#e9d9de]">Tradición y nueva imagen</div>
                   <div className="mt-5 text-3xl font-semibold leading-tight">
                     Villagra’s
                     <br />
@@ -120,10 +128,11 @@ export default function Home() {
         <div className="mb-10 flex flex-col gap-4 md:flex-row md:items-end md:justify-between">
           <div>
             <div className="text-xs uppercase tracking-[0.28em] text-[#0f5132]">Servicios</div>
-            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Carta clara, estética fuerte y posicionamiento premium.</h2>
+            <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">Servicios claros, atención prolija y estilo cuidado.</h2>
           </div>
           <p className="max-w-xl text-sm leading-6 text-black/65 sm:text-base">
-            Precios visibles, presentación cuidada y foco en experiencia. Nada improvisado.
+            Precios visibles para los servicios principales. Para trabajos como alisado, color o cambios más específicos,
+            consultanos por WhatsApp para evaluar largo, cantidad y estado del cabello.
           </p>
         </div>
 
@@ -146,7 +155,7 @@ export default function Home() {
         <div className="grid gap-6 lg:grid-cols-2">
           <div className="rounded-[2rem] border border-black/10 bg-white/70 p-8 shadow-sm backdrop-blur">
             <div className="text-xs uppercase tracking-[0.28em] text-[#0f5132]">Horarios</div>
-            <h3 className="mt-3 text-2xl font-semibold">Atención organizada y visible.</h3>
+            <h3 className="mt-3 text-2xl font-semibold">Atención por orden de llegada.</h3>
             <div className="mt-6 space-y-3 text-sm sm:text-base">
               <Row label="Lunes" value="17:00 a 22:00" />
               <Row label="Martes a sábado" value="09:00 a 13:00 · 17:00 a 22:00" />
@@ -156,13 +165,13 @@ export default function Home() {
 
           <div className="rounded-[2rem] border border-black/10 bg-[#0f5132] p-8 text-white shadow-sm">
             <div className="text-xs uppercase tracking-[0.28em] text-[#ddb7c2]">Pagos</div>
-            <h3 className="mt-3 text-2xl font-semibold">Cobro simple y moderno.</h3>
+            <h3 className="mt-3 text-2xl font-semibold">Medios de pago simples.</h3>
             <p className="mt-5 max-w-xl text-sm leading-6 text-white/80 sm:text-base">
-              Efectivo y billeteras virtuales. Esta estructura visual deja espacio para sumar QR de pago,
-              Wi-Fi y futuras integraciones con reserva online o WhatsApp.
+              Podés abonar en efectivo, transferencia o débito. También podés consultar por WhatsApp antes de venir
+              si necesitás confirmar un servicio o precio específico.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              {['Efectivo', 'Billeteras virtuales', 'QR de pago'].map((item) => (
+              {['Efectivo', 'Transferencia', 'Débito'].map((item) => (
                 <span key={item} className="rounded-full border border-white/15 bg-white/10 px-4 py-2 text-sm">
                   {item}
                 </span>
@@ -176,23 +185,26 @@ export default function Home() {
         <div className="grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
           <div className="rounded-[2rem] border border-black/10 bg-white/70 p-8 shadow-sm backdrop-blur">
             <div className="text-xs uppercase tracking-[0.28em] text-[#0f5132]">Ubicación</div>
-            <h3 className="mt-3 text-3xl font-semibold">Presencia física clara.</h3>
+            <h3 className="mt-3 text-3xl font-semibold">Estamos en Av. Illia 509.</h3>
             <p className="mt-5 text-base leading-7 text-black/70">
-              Avenida Ilia 509, Catamarca Capital, Argentina.
+              Villagra’s Peluquería y Barbería atiende en Av. Illia 509, Catamarca Capital, Argentina.
             </p>
             <p className="mt-3 text-sm leading-6 text-black/60">
-              La landing está armada para que después puedas conectar mapa, botón real de WhatsApp,
-              Google Maps, formulario de turnos y reseñas.
+              Vení directamente dentro de los horarios de atención o consultanos por WhatsApp si querés preguntar por un servicio específico.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <a
-                href="#contacto"
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="rounded-full bg-[#0f5132] px-6 py-3 text-sm font-medium text-white"
               >
-                Solicitar turno
+                Consultar por WhatsApp
               </a>
               <a
-                href="https://maps.google.com/?q=Avenida+Ilia+509+Catamarca+Capital+Argentina"
+                href={mapsHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="rounded-full border border-black/10 bg-white px-6 py-3 text-sm font-medium"
               >
                 Abrir mapa
@@ -203,10 +215,11 @@ export default function Home() {
           <div className="rounded-[2rem] border border-black/10 bg-gradient-to-br from-[#f6f0e7] to-white p-5 shadow-sm">
             <div className="flex h-full min-h-[340px] items-end rounded-[1.5rem] border border-black/5 bg-[linear-gradient(135deg,rgba(15,81,50,0.06),rgba(221,183,194,0.20))] p-6">
               <div className="max-w-md rounded-[1.4rem] bg-white/85 p-5 backdrop-blur">
-                <div className="text-xs uppercase tracking-[0.25em] text-[#0f5132]">Experiencia de marca</div>
-                <div className="mt-2 text-2xl font-semibold">Diseñada para vender más.</div>
+                <div className="text-xs uppercase tracking-[0.25em] text-[#0f5132]">Historia familiar</div>
+                <div className="mt-2 text-2xl font-semibold">Una peluquería con trayectoria.</div>
                 <p className="mt-3 text-sm leading-6 text-black/65">
-                  El objetivo no es solo verse bien: es transmitir nivel, confianza y profesionalismo para que la peluquería gane presencia y convierta mejor.
+                  Villagra’s forma parte de una historia familiar de peluquería que viene desde 1965,
+                  con presencia en esta ubicación desde 1990 y una nueva etapa de imagen, servicio y crecimiento.
                 </p>
               </div>
             </div>
@@ -218,24 +231,29 @@ export default function Home() {
         <div className="mx-auto max-w-7xl rounded-[2.2rem] bg-[#1c2b24] px-8 py-12 text-white shadow-2xl sm:px-10 lg:px-12">
           <div className="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
             <div>
-              <div className="text-xs uppercase tracking-[0.3em] text-[#ddb7c2]">Cierre premium</div>
+              <div className="text-xs uppercase tracking-[0.3em] text-[#ddb7c2]">Contacto</div>
               <h2 className="mt-3 text-3xl font-semibold sm:text-4xl">
-                Villagra’s peluquería y barbería
+                Villagra’s Peluquería y Barbería
               </h2>
               <p className="mt-4 max-w-2xl text-sm leading-7 text-white/75 sm:text-base">
-                Esta landing ya está pensada para dar una imagen superior a una peluquería promedio. Está lista como base visual fuerte para mostrar, ajustar y luego publicar.
+                Estamos en Av. Illia 509, Catamarca Capital. Atendemos por orden de llegada y también podés escribirnos
+                por WhatsApp para consultar por servicios, precios o disponibilidad.
               </p>
             </div>
 
             <div className="flex flex-wrap gap-3">
               <a
-                href="https://wa.me/"
+                href={whatsappHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="rounded-full bg-white px-6 py-3 text-sm font-medium text-[#1c2b24] transition hover:-translate-y-0.5"
               >
                 WhatsApp
               </a>
               <a
-                href="https://www.instagram.com/"
+                href={instagramHref}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="rounded-full border border-white/15 bg-white/10 px-6 py-3 text-sm font-medium text-white transition hover:bg-white/15"
               >
                 Instagram
