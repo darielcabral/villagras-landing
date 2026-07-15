@@ -5,9 +5,9 @@ export default function Home() {
   const mapsHref = 'https://maps.google.com/?q=Av.+Illia+509+Catamarca+Capital+Argentina';
 
   const services = [
-    { name: 'Corte de hombre', price: '$15.000', desc: 'Corte prolijo, actual o clásico, con terminación cuidada.' },
-    { name: 'Corte de niño', price: '$12.000', desc: 'Atención tranquila, prolija y con paciencia para los más chicos.' },
-    { name: 'Corte de dama', price: '$20.000', desc: 'Servicio pensado para renovar la imagen con detalle y presencia.' },
+    { name: 'Corte de hombre', price: '$18.000', desc: 'Corte prolijo, actual o clásico, con terminación cuidada.' },
+    { name: 'Corte de niño', price: '$15.000', desc: 'Atención tranquila, prolija y con paciencia para los más chicos.' },
+    { name: 'Corte de dama', price: '$25.000', desc: 'Servicio pensado para renovar la imagen con detalle y presencia.' },
     { name: 'Perfilado de barba', price: '$6.000', desc: 'Definición, simetría y terminación limpia.' },
   ];
 
